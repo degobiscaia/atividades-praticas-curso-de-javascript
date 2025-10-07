@@ -1,0 +1,51 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    box-sizing: border-box;
+    font-size: large;
+}
+
+.campo{
+    display: flex;
+    align-items: center;
+    background-color: rgb(168, 163, 163);
+    color: black;
+    width: 200px;
+    border-radius: 5px;
+    margin: 5px;
+    justify-content: center;
+    text-align: center;
+}
+
+button{
+    background-color: rgb(12, 163, 12);
+    width: 40px;
+    cursor: pointer;
+    margin: 5px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: rgb(35, 112, 184);
+}
+
+
+div{
+    background-color: rgb(168, 163, 163);
+    width: 200px;
+    height: 23px;
+}
+
+label{
+    display: flex;
+    margin-left: 10px;
+}
+
+
+h1{
+    text-align: start;
+    margin-left: 10px;
+}

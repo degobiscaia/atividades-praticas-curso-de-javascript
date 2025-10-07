@@ -1,0 +1,26 @@
+body{
+   background-color: #070707d5;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 0px;
+   padding: 0px;
+   height: 100vh;
+   width: auto;
+}
+
+
+
+#btn_texto{
+   background-color: rgb(96, 236, 14);
+   border-radius: 10px;
+   padding: 10px;
+   cursor: pointer; 
+   border: none;
+   color: #000;
+}
+
+
+#btn_texto:hover{
+   background-color: rgb(241, 11, 222);
+}
